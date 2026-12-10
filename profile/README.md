@@ -25,7 +25,7 @@ Each study lists the exact versions of the runner and protocol it used, so its r
 ## People
 
 - **Peter Skov-Andersen** ([@peterskov-andersen](https://github.com/peterskov-andersen)): [his role and affiliation, in his words]. Leads study design and EEG.
-- **Tessa** ([@hi_tessaract](https://x.com/hi_tessaract) · [tessaract.xyz](https://tessaract.xyz)): designer and builder. Built the Kasina Runner; leads product, experience design and tools.
+- **Tessa Maneewong** ([@tessa-maneewong]([https://github.com/peterskov-andersen](https://github.com/tessaractt)): designer and builder. Built the Kasina Runner; leads product, experience design and tools.
 
 ## Studies so far
 
